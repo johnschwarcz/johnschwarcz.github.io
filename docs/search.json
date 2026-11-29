@@ -11,7 +11,7 @@
     "href": "research.html#cognitive-gridworld",
     "title": "Research",
     "section": "Cognitive Gridworld",
-    "text": "Cognitive Gridworld\nI developed Cognitive Gridworld, an open-source framework for investigating how agents learn the compositional structure of the world from naturalistic feedback.\nResources: GitHub Repository, Paper Replication Code"
+    "text": "Cognitive Gridworld\nI developed Cognitive Gridworld, an open-source framework for investigating how agents learn the compositional structure of the world from naturalistic feedback.\nResources: Environment (coggrid), Paper Replication Code"
   },
   {
     "objectID": "research.html#representation-classification-chains-rcc",
