@@ -18,7 +18,7 @@
     "href": "research.html#representation-classification-chains-rcc",
     "title": "Research",
     "section": "Representation Classification Chains (RCC)",
-    "text": "Representation Classification Chains (RCC)\nI designed the Representation Classification Chains architecture, which tackles continual meta-learning as a variational-inference problem. The key insight was to seperate gradients for variable inference (meta-learning) and parameter estimation (continual-learning).\nResources: GitHub Repository"
+    "text": "Representation Classification Chains (RCC)\nI designed the Representation Classification Chains architecture, which tackles continual meta-learning as a variational-inference problem. The key insight was to separate gradients for variable inference (meta-learning) and parameter estimation (continual-learning).\nResources: GitHub Repository"
   },
   {
     "objectID": "research.html#technical-toolkit-methods",

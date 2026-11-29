@@ -17,7 +17,7 @@ I developed **Cognitive Gridworld**, an open-source framework for investigating 
 
 ## Representation Classification Chains (RCC)
 I designed the **Representation Classification Chains** architecture, which tackles continual meta-learning as a variational-inference problem.
-The key insight was to seperate gradients for variable inference (meta-learning) and parameter estimation (continual-learning).
+The key insight was to separate gradients for variable inference (meta-learning) and parameter estimation (continual-learning).
 
 **Resources:** [GitHub Repository](https://github.com/johnschwarcz/rcc)
 
