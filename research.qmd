@@ -11,7 +11,7 @@ I investigate how intelligent systems—both biological and artificial—general
 ## Cognitive Gridworld
 I developed **Cognitive Gridworld**, an open-source framework for investigating how agents learn the compositional structure of the world from naturalistic feedback.
 
-**Resources:** [GitHub Repository](https://github.com/johnschwarcz/coggrid)
+**Resources:** [GitHub Repository](https://github.com/johnschwarcz/coggrid), [Paper Replication Code](https://github.com/johnschwarcz/CognitiveGridworld)
 
 ---
 
