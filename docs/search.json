@@ -11,14 +11,14 @@
     "href": "research.html#cognitive-gridworld",
     "title": "Research",
     "section": "Cognitive Gridworld",
-    "text": "Cognitive Gridworld\nI developed Cognitive Gridworld, an open-source framework for investigating how agents learn the compositional structure of the world from naturalistic feedback.\nResources: GitHub Repository"
+    "text": "Cognitive Gridworld\nI developed Cognitive Gridworld, an open-source framework for investigating how agents learn the compositional structure of the world from naturalistic feedback.\nResources: Environment (coggrid), Paper Replication Code"
   },
   {
     "objectID": "research.html#representation-classification-chains-rcc",
     "href": "research.html#representation-classification-chains-rcc",
     "title": "Research",
     "section": "Representation Classification Chains (RCC)",
-    "text": "Representation Classification Chains (RCC)\nI designed the Representation Classification Chains architecture, which tackles continual meta-learning as a variational-inference problem. The key insight was to seperate gradients for variable inference (meta-learning) and parameter estimation (continual-learning).\nResources: GitHub Repository"
+    "text": "Representation Classification Chains (RCC)\nI designed the Representation Classification Chains architecture, which tackles continual meta-learning as a variational-inference problem. The key insight was to separate gradients for variable inference (meta-learning) and parameter estimation (continual-learning).\nResources: GitHub Repository"
   },
   {
     "objectID": "research.html#technical-toolkit-methods",
@@ -35,25 +35,18 @@
     "text": "I am a computational neuroscientist specializing in the neural mechanisms of cognitive flexibility, integrating biological, computational and theoretical perspectives for a holistic approach.\nI recently completed my doctoral degree at the Edmond & Lily Safra Center for Brain Sciences (ELSC) at the Hebrew University of Jerusalem."
   },
   {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
-    "section": "",
-    "text": "About this site"
-  },
-  {
     "objectID": "publications.html",
     "href": "publications.html",
     "title": "John Schwarcz",
     "section": "",
-    "text": "Marmur, G., Rajabi, H., Schwarcz, J., Reiner, R., Kadmon, J., & Lottem, E. (2026). Orbitofrontal cortex contributes to context-dependent timing under ambiguity. iScience, 29(8), 117110.\nSchwarcz, J. (2026). Factorization regret mediates compositional generalization in latent space. arXiv preprint arXiv:2603.27134.\nSchwarcz, J., Bauer, J., Rajabi, H., Marmur, G., Reiner, R., Lottem, E., & Kadmon, J. (2025). Neural mechanisms of flexible perceptual inference. PLOS Computational Biology, 21(12), e1013675."
+    "text": "Marmur, G., Rajabi, H., Schwarcz, J., Reiner, R., Kadmon, J., & Lottem, E. (2026). Orbitofrontal cortex contributes to context-dependent timing under ambiguity. iScience, 29(8), 117110.\nSchwarcz, J. (2026). Factorization Regret mediates compositional generalization in latent space. arXiv preprint arXiv:2603.27134.\nSchwarcz, J., Bauer, J., Rajabi, H., Marmur, G., Reiner, R., Lottem, E., & Kadmon, J. (2025). Neural mechanisms of flexible perceptual inference. PLOS Computational Biology, 21(12), e1013675."
   },
   {
     "objectID": "publications.html#publications",
     "href": "publications.html#publications",
     "title": "John Schwarcz",
     "section": "",
-    "text": "Marmur, G., Rajabi, H., Schwarcz, J., Reiner, R., Kadmon, J., & Lottem, E. (2026). Orbitofrontal cortex contributes to context-dependent timing under ambiguity. iScience, 29(8), 117110.\nSchwarcz, J. (2026). Factorization regret mediates compositional generalization in latent space. arXiv preprint arXiv:2603.27134.\nSchwarcz, J., Bauer, J., Rajabi, H., Marmur, G., Reiner, R., Lottem, E., & Kadmon, J. (2025). Neural mechanisms of flexible perceptual inference. PLOS Computational Biology, 21(12), e1013675."
+    "text": "Marmur, G., Rajabi, H., Schwarcz, J., Reiner, R., Kadmon, J., & Lottem, E. (2026). Orbitofrontal cortex contributes to context-dependent timing under ambiguity. iScience, 29(8), 117110.\nSchwarcz, J. (2026). Factorization Regret mediates compositional generalization in latent space. arXiv preprint arXiv:2603.27134.\nSchwarcz, J., Bauer, J., Rajabi, H., Marmur, G., Reiner, R., Lottem, E., & Kadmon, J. (2025). Neural mechanisms of flexible perceptual inference. PLOS Computational Biology, 21(12), e1013675."
   },
   {
     "objectID": "publications.html#conferences-invited-talks",
