@@ -1,3 +1,7 @@
+---
+pagetitle: "Publications"
+---
+
 ## Publications
 
 *   Marmur, G., Rajabi, H., **Schwarcz, J.**, Reiner, R., Kadmon, J., & Lottem, E. (2026). Orbitofrontal cortex contributes to context-dependent timing under ambiguity. *iScience*, 29(8), 117110.
